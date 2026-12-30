@@ -2,6 +2,8 @@
 
 Fondos animados para Windows 11: la lluvia de Matrix o tus propios vídeos, en el escritorio, en el salvapantallas y, como imagen fija, en la pantalla de bloqueo.
 
+Durante mucho tiempo use un SW que hacía ésto pero se cargaba la mitad de tu ram. Lo simpifiqué tanto como pude y armé sólo un par de temas.
+
 Son unos pocos ficheros de C# y PowerShell. Se compila con lo que ya trae Windows, sin instalar nada.
 
 ![Lluvia de Matrix](captura.png)
