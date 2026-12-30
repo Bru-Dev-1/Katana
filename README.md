@@ -1,0 +1,57 @@
+# Katana
+
+Fondos animados para Windows 11: la lluvia de Matrix o tus propios vídeos, en el escritorio, en el salvapantallas y, como imagen fija, en la pantalla de bloqueo.
+
+Son unos pocos ficheros de C# y PowerShell. Se compila con lo que ya trae Windows, sin instalar nada.
+
+![Lluvia de Matrix](captura.png)
+
+## Qué hace
+
+- **Matrix**: dibujada por la gráfica, con color (también arcoíris), velocidad y densidad a elegir.
+- **Temas**: cada carpeta dentro de `Videos` es un tema y sus vídeos van rotando al azar.
+- **Varios monitores**: cada uno usa la versión del vídeo que le toca por resolución. Se pueden enchufar y quitar en marcha.
+- **Vídeos nuevos**: se adaptan solos a las pantallas conectadas, a 30 fps y sin audio.
+- **Pantalla de bloqueo**: sigue al fondo que haya puesto.
+- **Se pausa** cuando no se ve el escritorio, al bloquear, con la pantalla apagada, con el ahorro de energía y, si se quiere, con batería.
+
+## Instalar
+
+En PowerShell, dentro de la carpeta:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\compilar.ps1
+```
+
+```powershell
+.\Katana.exe
+```
+
+Todo lo demás está en el icono de la bandeja. Para que arranque con Windows, crea un acceso directo a `Katana.exe` en la carpeta que abre `shell:startup`.
+
+## Añadir vídeos
+
+El repositorio no incluye ninguno. Crea una carpeta por tema y mete los tuyos (`.mp4`, `.m4v`, `.mov` o `.wmv`):
+
+```
+Videos\
+    Mi tema\
+        uno.mp4
+        otro.mp4
+```
+
+Katana crea al lado las carpetas `1080p`, `1200p`... con las versiones para cada pantalla, y `bloqueo` con las imágenes. Al quitar un vídeo, lo suyo va a la papelera la siguiente vez que arranca.
+
+## Salvapantallas
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\salvapantallas.ps1 -Minutos 5
+```
+
+Con `-Quitar` se desactiva.
+
+## Limitaciones
+
+- Probado solo en Windows 11 24H2 con gráfica Intel. En versiones anteriores el escritorio está montado de otra forma y es posible que no se enganche.
+- La pantalla de bloqueo es una imagen fija; Windows no admite vídeo ahí.
+- Los vídeos se recortan para llenar la pantalla; lo ideal es que sean 16:9.

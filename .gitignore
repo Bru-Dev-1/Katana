@@ -1,0 +1,11 @@
+# videos y capturas, que tienen dueño
+Videos/
+bloqueo.jpg
+
+# lo que se genera
+*.exe
+*.scr
+*.tmp
+*.log
+config.txt
+prueba.png
