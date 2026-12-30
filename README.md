@@ -8,6 +8,8 @@ Son unos pocos ficheros de C# y PowerShell. Se compila con lo que ya trae Window
 
 ![Lluvia de Matrix](captura.png)
 
+![Lluvia de Matrix en arcoíris](captura-arcoiris.jpg)
+
 ## Qué hace
 
 - **Matrix**: dibujada por la gráfica, con color (también arcoíris), velocidad y densidad a elegir.
@@ -33,7 +35,7 @@ Todo lo demás está en el icono de la bandeja. Para que arranque con Windows, c
 
 ## Añadir vídeos
 
-El repositorio no incluye ninguno. Crea una carpeta por tema y mete los tuyos (`.mp4`, `.m4v`, `.mov` o `.wmv`):
+El repositorio no incluye ninguno; en [TEMAS.md](TEMAS.md) hay tres temas ya elegidos con sus enlaces. Crea una carpeta por tema y mete los tuyos (`.mp4`, `.m4v`, `.mov` o `.wmv`):
 
 ```
 Videos\
@@ -57,3 +59,7 @@ Con `-Quitar` se desactiva.
 - Probado solo en Windows 11 24H2 con gráfica Intel. En versiones anteriores el escritorio está montado de otra forma y es posible que no se enganche.
 - La pantalla de bloqueo es una imagen fija; Windows no admite vídeo ahí.
 - Los vídeos se recortan para llenar la pantalla; lo ideal es que sean 16:9.
+
+## Licencia
+
+[MIT](LICENSE) para el código. Los vídeos enlazados en TEMAS.md son de sus autores.
