@@ -6,9 +6,13 @@ Durante mucho tiempo usé un SW que hacía esto pero se cargaba la mitad de tu r
 
 Son unos pocos ficheros de C# y PowerShell. Se compila con lo que ya trae Windows, sin instalar nada.
 
-![Lluvia de Matrix](captura.png)
+| Matrix | OP |
+|---|---|
+| ![Matrix](captura.png) | [![OP](https://moewalls.com/wp-content/uploads/2024/07/luffy-gear-5-lightning-god-one-piece-thumb.jpg)](https://moewalls.com/anime/luffy-gear-5-lightning-god-one-piece-live-wallpaper/) |
+| **OP Soft** | **Black Clover** |
+| [![OP Soft](https://moewalls.com/wp-content/uploads/2023/12/going-merry-ship-one-thumb.jpg)](https://moewalls.com/anime/going-merry-ship-one-piece-live-wallpaper/) | [![Black Clover](https://moewalls.com/wp-content/uploads/2023/06/black-asta-demon-dweller-sword-black-clover-thumb.jpg)](https://moewalls.com/anime/black-asta-demon-dweller-sword-black-clover-live-wallpaper/) |
 
-![Lluvia de Matrix en arcoíris](captura-arcoiris.jpg)
+Las miniaturas de los temas son de sus autores y se cargan desde MoeWalls. La lista completa está en [TEMAS.md](TEMAS.md).
 
 ## Qué hace
 
